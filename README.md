@@ -1,4 +1,4 @@
- 💈**Barbearia Scheibe Barber.**
+# 💈**Barbearia Scheibe Barber.**
 
 Site desenvolvido para o nicho de barbearia, cujo nome homenageia o **professor** barbudo e estiloso das disciplinas de *Introdução à Programação* e *Programação Mobile*, **Thiago Scheibe**. A **Barbearia Scheibe Barber** é uma *barbearia fictícia* criada como primeiro projeto prático enquanto estudante do 2º período do **Curso Técnico em Desenvolvimento de Sistemas**, do Colégio Estadual Rodolpho Zaninelli.
 O projeto apresenta a marca, sua história e os serviços de forma visual e acessível para clientes e visitantes, tendo sido escrito 100% em HTML5 e CSS3 nas aulas de **Front-End**, conforme o aprendizado e desenvolvimento dos conhecimentos repassados pela professora [Angélica Neckel Vinci](https://github.com/profangelneckel).
