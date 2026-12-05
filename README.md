@@ -17,10 +17,8 @@ Para quem acessa a página, o site reúne as principais informações do estabel
 
 
 ## Prévia do Projeto: 
-> 💡 *Dica: Adicione aqui capturas de tela (prints) do site aberto no navegador (Início, Serviços com o efeito antes/depois e Contato) e suba as imagens em uma pasta no repositório para que quem abrir o GitHub tenha o visual direto da página, sem precisar clicar em links.*
+<img width="1901" height="900" alt="sheibe-barber-homeI" src="https://github.com/user-attachments/assets/57a6ac2f-5eb6-49d6-a823-e1c25fd818b0" />
 
-*Exemplo de como incluir uma imagem quando ela estiver no repositório:*
-`![Tela inicial do site Scheibe Barber](./assets/home-preview.png)`
 
 
 ## Tecnologias Utilizadas:
