@@ -18,7 +18,17 @@ Para quem acessa a página, o site reúne as principais informações do estabel
 
 ## Prévia do Projeto: 
 <img width="1901" height="900" alt="sheibe-barber-homeI" src="https://github.com/user-attachments/assets/57a6ac2f-5eb6-49d6-a823-e1c25fd818b0" />
+<img width="1876" height="901" alt="sheibe-barber-homeII" src="https://github.com/user-attachments/assets/9d54c93f-7df0-49c5-bfaa-4f28e4af7104" />
+<img width="1897" height="902" alt="sheibe-barber-homeIII" src="https://github.com/user-attachments/assets/adb5b430-9e0a-4dd9-aeb8-f02a6b4f4f86" />
+<img width="1897" height="912" alt="sheibe-barber-homeIV" src="https://github.com/user-attachments/assets/f0da67aa-5ccf-43a1-b55a-211dfc86752f" />
+<img width="1896" height="911" alt="sheibe-barber-homeV" src="https://github.com/user-attachments/assets/5b1224ca-43a3-46ad-a8ed-610e6659265d" />
 
+<img width="1897" height="906" alt="sheibe-barber-servicosI" src="https://github.com/user-attachments/assets/f0b49bff-08fb-4c04-857c-106291b7c30f" />
+<img width="1900" height="902" alt="sheibe-barber-servicosII" src="https://github.com/user-attachments/assets/0e02ff75-f8b0-4659-8c66-67919e7064fb" />
+
+<img width="1872" height="872" alt="sheibe-barber-contatoI" src="https://github.com/user-attachments/assets/4a075d33-a154-44e1-aeba-1ddfc665e694" />
+<img width="1892" height="905" alt="sheibe-barber-contatoII" src="https://github.com/user-attachments/assets/c27ca457-27d8-4370-a527-2abbfff6d9b1" />
+<img width="1897" height="902" alt="sheibe-barber-contatoIII" src="https://github.com/user-attachments/assets/4b9cea63-bd92-4687-87b8-5600f57504b3" />
 
 
 ## Tecnologias Utilizadas:
